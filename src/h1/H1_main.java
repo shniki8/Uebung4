@@ -3,7 +3,7 @@ public class H1_main {
 public static void main(String[] args) {
     int zone = 3;
     double price = 0;
-
+//0
 
     switch (zone) {
         
